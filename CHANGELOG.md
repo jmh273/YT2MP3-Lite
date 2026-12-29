@@ -6,6 +6,10 @@
 - Chrome 插件（發行包的 `chrome-extension\`）：在 YouTube 影片頁直接下載，Lite 沒開時自動叫起。
   `yt2mp3-lite.exe` 啟動時會自動登錄給 Chrome 使用（只寫目前使用者的登錄檔）。
 
+### 修正
+- `update.bat` 改為更新自己所在的資料夾。以前固定檢查 `C:\Tools\YT2MP3-Lite`，解壓在別處的人
+  會重新下載，而且新版裝到那個資料夾、原本那份沒更新。
+
 ### 變更
 - 內建下載元件 yt-dlp 2026.7.4 → 2026.12.12、yt-dlp-ejs 0.8.0 → 0.9.0：舊版已無法下載（YouTube 改版）。
 

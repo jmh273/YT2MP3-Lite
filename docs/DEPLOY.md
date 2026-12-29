@@ -39,7 +39,7 @@ GitHub Actions（`.github/workflows/release.yml`）會：
 ## update.bat 的預設值
 
 - `REPO=jmh273/YT2MP3-Lite`
-- `INSTALL_DIR=C:\Tools\YT2MP3-Lite`（和完整版的 `C:\Tools\YT-MP3` 分開）
+- `INSTALL_DIR`：`update.bat` 所在的資料夾；旁邊沒有 `yt2mp3-lite.exe` 時用 `C:\Tools\YT2MP3-Lite`（和完整版的 `C:\Tools\YT-MP3` 分開）
 
 兩者都可以用環境變數覆寫。repo 為公開，`update.bat` 匿名下載即可，不需要 token。
 
