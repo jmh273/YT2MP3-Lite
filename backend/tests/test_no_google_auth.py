@@ -62,7 +62,7 @@ def forbidden_requirement_hits(text: str) -> list[str]:
 
 
 def backend_sources() -> dict[str, str]:
-    files = [BACKEND / "main.py", BACKEND / "__main__.py", BACKEND / "ytdlp_loader.py"]
+    files = [BACKEND / "main.py", BACKEND / "__main__.py", BACKEND / "native_host.py", BACKEND / "ytdlp_loader.py"]
     return {f.name: f.read_text(encoding="utf-8") for f in files}
 
 

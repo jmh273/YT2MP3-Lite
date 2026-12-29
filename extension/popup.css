@@ -1,0 +1,21 @@
+:root { --accent: #c4302b; --line: #dcdcdc; --muted: #666; --radius: 8px; }
+* { box-sizing: border-box; }
+body { width: 320px; margin: 0; padding: 14px; font: 14px/1.45 'Microsoft JhengHei UI', 'Segoe UI', sans-serif; color: #1f1f1f; background: #fff; }
+header { display: flex; align-items: flex-start; gap: 8px; margin-bottom: 12px; }
+h1 { flex: 1; margin: 0; font-size: 15px; font-weight: 600; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.row { display: flex; gap: 8px; }
+select, .primary { height: 36px; border-radius: var(--radius); font: inherit; }
+select { flex: 1; min-width: 0; padding: 0 8px; border: 1px solid var(--line); background: #fff; }
+.primary { flex: 1; border: 0; background: var(--accent); color: #fff; font-weight: 600; cursor: pointer; }
+.primary:hover { filter: brightness(0.92); }
+.primary:disabled { background: #d5d5d5; color: #777; cursor: default; filter: none; }
+.icon { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border: 0; border-radius: 6px; background: none; color: var(--muted); font-size: 14px; cursor: pointer; }
+.icon:hover { background: #f0f0f0; }
+:focus-visible { outline: 2px solid #1565c0; outline-offset: 2px; }
+#jobs { list-style: none; margin: 0; padding: 0; max-height: 260px; overflow-y: auto; }
+#jobs li { padding: 10px 0 0; margin-top: 12px; border-top: 1px solid var(--line); }
+.job-head { display: flex; gap: 8px; align-items: center; }
+.job-title { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.status { color: var(--muted); font-size: 13px; white-space: nowrap; }
+.error { margin: 6px 0 0; color: #b3261e; font-size: 13px; }
+progress { display: block; width: 100%; height: 6px; margin-top: 6px; accent-color: var(--accent); }

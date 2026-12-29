@@ -5,6 +5,13 @@
 
 第一次執行若出現「Windows 已保護您的電腦」：點「其他資訊」→「仍要執行」。
 
+## Chrome 插件
+1. 先開一次 `yt2mp3-lite.exe`。
+2. Chrome 開 `chrome://extensions` → 打開「開發人員模式」→「載入未封裝項目」→ 選這裡的 `chrome-extension` 資料夾。
+3. 在 YouTube 影片頁按插件圖示下載。Lite 沒開會自動開啟。
+
+更新程式後，在 `chrome://extensions` 按一次插件的重新載入鈕。
+
 ## 更新
 執行這個資料夾裡的 `update.bat`。不需要 GitHub 帳號。
 

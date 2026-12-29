@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "YT → MP3 Lite",
+  "version": "0.1.0",
+  "description": "在 YouTube 影片頁直接用 YT2MP3-Lite 下載",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsAENZdUYdaaGH5lz18zvo+Sd6GdzYfWyXccggg2s/QE47O3sg/iJ5eaxvpaHPfhiJ51f+ZMUarhIXZnyeqOsqA9aRmT18e7Qe2wrhBviKtglK1059HXLWtqXWOLO10cDm7FJ2xN2dkQ6bd8UFj2uhEB7c6QHMueg6n4ojgHg3zLATHBBB1HFX92f4lT3k/zQDhqymGshYxW/OPJhi7EpkIf/tBfV2gSCquF1SpruXGY4+8zWLzdqvZwQ7w5odW1ut2ReIQz788sWD8D7rqLmIHOyG7gBMeF5i9l2RPoP42GvHq4Ztba8V9G49ozroop0wnz06rHTWSUjRpubbdrE9wIDAQAB",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8010/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "下載這支影片"
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}

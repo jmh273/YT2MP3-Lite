@@ -83,6 +83,7 @@ copy /y "%TOOLS%\mp3gain.exe"         "%BUNDLE%\" >nul || exit /b 1
 REM deno 是 yt-dlp 解 YouTube nsig challenge 的 JS runtime；缺了下載會全面 403。
 copy /y "%TOOLS%\deno.exe"            "%BUNDLE%\" >nul || exit /b 1
 copy /y "%REPO_ROOT%\scripts\update.bat" "%BUNDLE%\" >nul || exit /b 1
+xcopy "%REPO_ROOT%\extension" "%BUNDLE%\chrome-extension\" /e /i /q || exit /b 1
 if exist "%REPO_ROOT%\THIRD-PARTY-NOTICES.txt" (
     copy /y "%REPO_ROOT%\THIRD-PARTY-NOTICES.txt" "%BUNDLE%\" >nul || exit /b 1
 ) else (

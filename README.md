@@ -42,6 +42,19 @@
 2. 右邊「下載」分頁選格式與音質，按下載。
 3. 檔案存在設定頁的「輸出資料夾」（預設 `音樂\YT-MP3\`），每天一個日期資料夾。
 
+### Chrome 插件：在 YouTube 頁面直接下載
+
+看影片時按插件圖示 → 選格式與音質 → 下載。Lite 沒開時會自動在背景開啟（縮在工作列）。
+
+安裝（只要做一次）：
+
+1. 先開一次 `yt2mp3-lite.exe`，讓 Chrome 找得到它。之後如果搬移資料夾，也要再開一次。
+2. Chrome 網址列輸入 `chrome://extensions`，打開右上角「開發人員模式」。
+3. 按「載入未封裝項目」，選安裝資料夾裡的 `chrome-extension`。
+
+執行 `update.bat` 更新後，到 `chrome://extensions` 按插件的重新載入鈕，或重開 Chrome。
+插件一次抓一支影片；播放清單、搜尋、音量正規化請用 Lite 的畫面（插件右上角的圖示可以打開）。
+
 ### 下載失敗怎麼辦
 
 1. 到「設定」→「下載元件」→「查詢最新版」→「更新下載元件」，關掉程式再開。
@@ -97,6 +110,10 @@ npm run dev     # http://localhost:5173，/api 代理到 8010
 ```
 
 或直接雙擊 `start.bat`。
+
+插件原始碼在 `extension/`，用「載入未封裝項目」載入這個資料夾即可。開發環境不會自動登錄，要先跑一次
+`backend/.venv/Scripts/python.exe backend/__main__.py --register-extension`
+（移除用 `--unregister-extension`）。開啟發行版 exe 會把登錄改回指向 exe。
 
 ### 測試
 

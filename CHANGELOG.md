@@ -1,5 +1,11 @@
 # Changelog
 
+## 未發版
+
+### 新增
+- Chrome 插件（發行包的 `chrome-extension\`）：在 YouTube 影片頁直接下載，Lite 沒開時自動叫起。
+  `yt2mp3-lite.exe` 啟動時會自動登錄給 Chrome 使用（只寫目前使用者的登錄檔）。
+
 ## 0.1.1 — 2026-11-21
 
 ### 修正
